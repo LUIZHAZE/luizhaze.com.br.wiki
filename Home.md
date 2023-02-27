@@ -1,1 +1,1 @@
-Welcome to the luizhaze.com.br wiki!
+[SITE](luizhaze.com.br) Welcome to the luizhaze.com.br wiki!
